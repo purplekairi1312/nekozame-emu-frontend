@@ -107,5 +107,5 @@ Every image and drawing, one by one, with its source and license: [Credits](docs
 
 The theme and the music aren't in this repo. They come with nekozame os:
 
-- The theme: GPL-3.0-or-later. Its photos are public domain (NOAA, Kawahara Keiga's paintings from the Naturalis Biodiversity Center, most of Evan-Amos's console photos); a few console photos are CC BY-SA 3.0. Each one is listed with its source and license in [photos/CREDITS.txt](https://github.com/purplekairi1312/nekozame-os/blob/main/system_files/usr/share/nekozame-os/es-de/photos/CREDITS.txt).
-- The music, "dolphin sanctuary": © 2026 purplekairi1312, all rights reserved. It isn't under the GPL. It may only be played as part of nekozame; copying it out, unscrambling it or sharing it isn't allowed without written permission ([its license](https://github.com/purplekairi1312/nekozame-os/blob/main/system_files/usr/share/nekozame-os/es-de/music/LICENSE)).
+- The theme: GPL-3.0-or-later. Its photos are public domain (NOAA, Kawahara Keiga's paintings from the Naturalis Biodiversity Center, most of Evan-Amos's console photos); a few console photos are CC BY-SA 3.0. Each one is listed with its source and license in [photos/CREDITS.txt](nekozame/photos/CREDITS.txt).
+- The music, "dolphin sanctuary": © 2026 purplekairi1312, all rights reserved. It isn't under the GPL. It may only be played as part of nekozame; copying it out, unscrambling it or sharing it isn't allowed without written permission ([its license](nekozame/music/LICENSE)).
